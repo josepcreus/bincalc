@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora Binària",
+  "description": "Una calculadora de base 2 que permet realitzar la suma de dos valors binaris i mostra el procediment pas a pas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
